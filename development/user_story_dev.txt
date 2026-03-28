@@ -6,11 +6,20 @@ standarisasi tailwind cdn bootstrap icon color hunt cht[biru soft #EEF1FF, dark 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 
 ===========dev job
-buat fungsi untuk render component
+buat fungsi untuk render component v
+
 jadikan website ini spa seperti react dan vue sederhana saja
 data dibuat dinamis dan disimpan di json
-
-============peraturan development web 
+buat asset dipointing ke asset sehingga bisa diakses misal <img src="img/what.png"/> semua format video img tanpa melibatkan costume element
+buat costume element link untuk handle spa 
+buat kode file di json di pointing ke data_klarifikasi berdasarkan type dan judul misal folder x [{assets:[
+    {type:video,data:x/video/video.mp4},
+    {type:image,data:x/imgs/xpatriot.jpg},
+]}]
+lalu data akan dimanipulasi dengan js di pointing ke ./asset/data_klarifikasi pada saat akan disuntikkan ke html
+==========bug 
+diklick about maka akan merender berulang ulang maka lakukan pencegahan pada pages jika lokasi saat ini adalah misal about
+============peraturan development web header
 
 panggil komponent yang digunakkan berulang contohnya 
 
@@ -21,3 +30,5 @@ footer
 pages akan di fetch dengan js dan semua asset yang ditangkap harus ./asset/img  didalam pages 
 
 https://www.w3schools.com/react/react_router.asp
+
+https://dev.to/moseeh_52/building-modern-spas-with-vanilla-javascript-a-beginners-guide-9a3
