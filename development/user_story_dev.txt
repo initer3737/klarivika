@@ -1,0 +1,23 @@
+user bisa menggunakkan komponent seperti navbar footer header seperti react ataupun vue component
+user bisa mengcostume warna lewat js dan menyimpan warna agar konsisten dan mudah untuk dirubah
+user bisa menggunakkan warna di theme yang mana sudah diconvert menjadi variable di inline style 
+standarisasi tailwind cdn bootstrap icon color hunt cht[biru soft #EEF1FF, dark #1A3263 ,medium #AAC4FF]
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+===========dev job
+buat fungsi untuk render component
+jadikan website ini spa seperti react dan vue sederhana saja
+data dibuat dinamis dan disimpan di json
+
+============peraturan development web 
+
+panggil komponent yang digunakkan berulang contohnya 
+
+header 
+  <outlet/>
+footer 
+
+pages akan di fetch dengan js dan semua asset yang ditangkap harus ./asset/img  didalam pages 
+
+https://www.w3schools.com/react/react_router.asp
